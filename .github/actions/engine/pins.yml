@@ -1,0 +1,13 @@
+# The engine and the journal that this paper uses.
+# https://scholar.nexus/oaktree-sapling/design/paper-ci#design-paper-ci-engine-ref
+
+engine_repo: Open-Scholar-Nexus/oaktree-sapling
+
+# The engine release that this paper runs, and the commit that its tag points at. CI refuses any
+# other.
+# Written together by `oak bootstrap` and `oak upgrade`.
+engine_version: v1.0.0-dev.7
+engine_commit: a9b1eea0510c8471465edf310632b8758c139f04
+
+# "." when this repository is the journal
+journal_repo: pollomarzo/oak-v1-smoke-journal

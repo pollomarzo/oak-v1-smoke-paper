@@ -5,25 +5,23 @@ version: 1
 project:
   # An id unique in the journal.
   # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: smoke-2026-oak-v1
+  title: Oak v1 smoke test paper
   github: https://github.com/pollomarzo/oak-v1-smoke-paper
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
+  authors:
+    - name:
+        given: Josiah
+        family: Carberry
+      orcid: 0000-0002-1825-0097
+      affiliations:
+        - Brown University
+      roles:
+        - conceptualization
+        - writing - original draft
+  keywords:
+    - smoke test
+    - oaktree-sapling
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
     - bib.bib
